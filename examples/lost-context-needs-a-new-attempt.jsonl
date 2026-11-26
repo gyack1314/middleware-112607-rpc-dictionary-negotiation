@@ -1,0 +1,16 @@
+{"at":0,"kind":"link","record":{"name":"x","epoch":1,"direction":"out","window":4,"memory":20,"codecs":["dict","plain"]}}
+{"at":0,"kind":"dict","record":{"id":"d1","memory":4,"digest":"one"}}
+{"at":1,"kind":"installed","record":{"name":"x","epoch":1,"direction":"out","dict":"d1","digest":"one"}}
+{"at":2,"kind":"msg","record":{"id":"m","link":"x","direction":"out","raw_bytes":4}}
+{"at":3,"kind":"start","record":{"id":"m","attempt":"old","epoch":1,"codec":"dict","dict":"d1","wire_bytes":2}}
+{"at":4,"kind":"frame","record":{"attempt":"old","start":0,"end":2,"text":"AA"}}
+{"at":5,"kind":"seen","record":{"attempt":"old","through":2}}
+{"at":6,"kind":"link","record":{"name":"x","epoch":2,"direction":"out","window":4,"memory":20,"codecs":["plain"]}}
+{"at":7,"kind":"resume","record":{"link":"x","epoch":2,"attempt":"old","has_context":false}}
+{"at":8,"kind":"restart","record":{}}
+{"at":9,"kind":"decoded","record":{"attempt":"old","outcome":"isolated"}}
+{"at":10,"kind":"start","record":{"id":"m","attempt":"new","epoch":2,"codec":"plain","wire_bytes":4}}
+{"at":11,"kind":"seen","record":{"attempt":"old","through":2}}
+{"at":12,"kind":"frame","record":{"attempt":"new","start":0,"end":4,"text":"data"}}
+{"at":13,"kind":"decoded","record":{"attempt":"new","outcome":"ok"}}
+{"at":14,"kind":"inspect","record":{"id":"m"}}

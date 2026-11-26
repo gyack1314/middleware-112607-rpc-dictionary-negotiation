@@ -1,0 +1,16 @@
+{"at":0,"kind":"link","record":{"name":"x","epoch":1,"direction":"out","window":4,"memory":12,"codecs":["dict","plain"]}}
+{"at":0,"kind":"dict","record":{"id":"d1","memory":4,"digest":"one"}}
+{"at":0,"kind":"dict","record":{"id":"d2","memory":4,"digest":"two"}}
+{"at":1,"kind":"installed","record":{"name":"x","epoch":1,"direction":"out","dict":"d1","digest":"one"}}
+{"at":2,"kind":"msg","record":{"id":"m","link":"x","direction":"out","raw_bytes":8}}
+{"at":3,"kind":"start","record":{"id":"m","attempt":"a","epoch":1,"codec":"dict","dict":"d1","wire_bytes":4}}
+{"at":4,"kind":"frame","record":{"attempt":"a","start":0,"end":4,"text":"ABCD"}}
+{"at":5,"kind":"seen","record":{"attempt":"a","through":4}}
+{"at":6,"kind":"evict","record":{"link":"x","direction":"out","dict":"d1"}}
+{"at":7,"kind":"link","record":{"name":"x","epoch":1,"direction":"out","window":4,"memory":10,"codecs":["dict","plain"]}}
+{"at":8,"kind":"inspect","record":{"id":"m"}}
+{"at":9,"kind":"decoded","record":{"attempt":"a","outcome":"ok"}}
+{"at":10,"kind":"evict","record":{"link":"x","direction":"out","dict":"d1"}}
+{"at":11,"kind":"uninstalled","record":{"link":"x","epoch":1,"direction":"out","dict":"d1"}}
+{"at":12,"kind":"installed","record":{"name":"x","epoch":1,"direction":"out","dict":"d2","digest":"two"}}
+{"at":13,"kind":"inspect","record":{"link":"x"}}
